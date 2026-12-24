@@ -14,6 +14,5 @@ When a command or file path appears to match one of these rules, read the listed
 | `worktree` | `.claude/rules/worktree.md` | Worktree-first workflow for host-run Elixir projects. |
 | `elixir-patterns` | `.claude/dynamic-rules/elixir-patterns.md` | Elixir language patterns. Timeouts, behaviour impls, list access, immutability, guards, OTP primitives. |
 | `worktree-admin-host` | `.claude/dynamic-rules/worktree-admin-host.md` | Worktree admin and cleanup make targets in host-run repos (host-shell / host-go / host-elixir). |
-| `worktree-cleanup` | `.claude/dynamic-rules/worktree-cleanup.md` | Hard gate — raw `git worktree remove` / `git worktree prune` are blocked; use `make worktree-cleanup` / `make worktree-prune`. |
 | `worktree-create-host` | `.claude/dynamic-rules/worktree-create-host.md` | Creating linked worktrees in host-run repos (host-shell / host-go / host-elixir) — branch source and the seed check. |
 | `worktree-smoke-host` | `.claude/dynamic-rules/worktree-smoke-host.md` | Readiness gate before implementation work in host-run repos (host-shell / host-go / host-elixir). |

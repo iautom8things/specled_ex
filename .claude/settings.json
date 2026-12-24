@@ -3,17 +3,6 @@
     "SPECLED_COMMAND_OUTPUT_DIR": "tmp/specled-command-output"
   },
   "hooks": {
-    "PreToolUse": [
-      {
-        "hooks": [
-          {
-            "type": "command",
-            "command": "$CLAUDE_PROJECT_DIR/.claude/scripts/inject-rules.py"
-          }
-        ],
-        "matcher": "Edit|Write|MultiEdit|Bash"
-      }
-    ],
     "SessionStart": [
       {
         "hooks": [

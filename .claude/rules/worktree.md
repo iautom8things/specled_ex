@@ -17,14 +17,12 @@ The core loop:
   `make worktree-bootstrap`, repair, and re-run smoke. For this profile smoke
   verifies `mix compile --warnings-as-errors` and `mix test --max-failures 1`.
 - Inspect: `make worktree-status` / `make worktree-info`.
-- Clean up: `make worktree-cleanup NAME=<name>` — never raw
-  `git worktree remove`/`prune`, which skip `worktree-profile-before-cleanup`
-  and leak whatever that teardown owns.
+- Clean up: `make worktree-cleanup NAME=<name>`.
 
 The detail behind each of these — creation mechanics, what smoke actually runs,
 the admin command table, `WORKTREE_CLEANUP_BASE` and the `FORCE=1` refusal
 gates — auto-loads the moment a matching command runs, via the `.claude/rules/`
 injection hook (`worktree-create-host`, `worktree-smoke-host`,
-`worktree-admin-host`, `worktree-cleanup`; adopt with
+`worktree-admin-host`; adopt with
 `sync-agent-rules --repo <repo> --adopt <names>`). It is not reproduced here so
 this file stays small in every session's context.
